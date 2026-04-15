@@ -3,9 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node init && vite",
     "server": "ts-node-dev --respawn --transpile-only server/index.ts",
-    "build": "vite build",
+    "build": "node init && vite build",
     "test": "vitest --run",
     "format.fix": "prettier --write .",
     "typecheck": "tsc"
